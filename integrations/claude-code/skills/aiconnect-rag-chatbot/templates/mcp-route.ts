@@ -1,5 +1,5 @@
 // The site's MCP server for the chat, at app/api/mcp/route.ts: search the site's pages and read one page,
-// from the index scripts/build-index.mjs writes. It holds no state, answers in JSON, caps each request and
+// from the index scripts/build-index.mjs writes. It holds no state, answers as an event stream, caps each request and
 // each result, gives a page longer than one result in parts, checks each result against the chat policy
 // before it leaves, and limits each visitor address to 60 requests a minute. The transport counts the bytes
 // of a request as it reads them, whatever length the request declares, which needs
